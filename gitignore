@@ -1,0 +1,8 @@
+# Runtime files created by the script
+.brave-versions-*.json
+.brave-manifest.txt
+Brave/
+Data/
+app/
+*.lnk
+Start-Brave.bat
